@@ -1,0 +1,15 @@
+[
+    {
+        "id": 1,
+        "code": "PJ-2026-1001",
+        "member_name": "adrian",
+        "member_id": "231011400373",
+        "book_id": 16,
+        "book_title": "Artificial Intelligence Ethics & Governance",
+        "loan_date": "2026-12-04",
+        "due_date": "2026-12-11",
+        "return_date": null,
+        "fine": 0,
+        "created_at": "2026-12-04 08:13:07"
+    }
+]

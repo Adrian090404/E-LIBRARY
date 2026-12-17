@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "identity": "23101140",
+        "name": "dani",
+        "role": "member",
+        "type": "Mahasiswa",
+        "password_hash": "$2y$10$FB8CwGkNTzZ8a85zAsa/FuDo3ccyixDFXDF8NnS7lZsTnmKq9hAgC",
+        "created_at": "2026-12-04 08:04:35"
+    },
+    {
+        "id": 2,
+        "identity": "12345",
+        "name": "dono",
+        "role": "member",
+        "type": "Dosen / Peneliti",
+        "password_hash": "$2y$10$ce1Nuv7KORwNjHbfXC/b2.PYZeYINwmcF3crZ9QyWO1Kvqrd056ZS",
+        "created_at": "2026-12-04 08:05:16"
+    },
+    {
+        "id": 3,
+        "identity": "0987",
+        "name": "janu",
+        "role": "admin",
+        "type": "Pustakawan",
+        "password_hash": "$2y$10$H3MXbmKJB85mRSxegnRxvOcSBtEQNtRi8Mn1oroYiipTO0Ih2k72i",
+        "created_at": "2026-12-04 08:05:54"
+    },
+    {
+        "id": 4,
+        "identity": "231011400373",
+        "name": "adrian",
+        "role": "member",
+        "type": "Mahasiswa",
+        "password_hash": "$2y$10$V3Egy.g42wzJbpiksnrIAuNMY9B6sxKpqBnrLfldoCpGqYaqCNVn6",
+        "created_at": "2026-12-04 08:12:45"
+    },
+    {
+        "id": 5,
+        "identity": "23123",
+        "name": "dani",
+        "role": "member",
+        "type": "Mahasiswa",
+        "password_hash": "$2y$10$ce6SPBmdYnow/Sd4ykx2jum0NkqGXamIvTNdNi6WpnCxX2bz3wt8y",
+        "created_at": "2026-12-04 08:13:43"
+    },
+    {
+        "id": 6,
+        "identity": "56789",
+        "name": "jani",
+        "role": "admin",
+        "type": "Pustakawan",
+        "password_hash": "$2y$10$1WSrN4xwXM1xyCXf.DYYV.d0T7GoTCiM7Ky6AqCoKZcnI.LZCybiq",
+        "created_at": "2026-12-04 08:14:29"
+    }
+]
